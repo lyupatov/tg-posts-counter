@@ -1,0 +1,4 @@
+Telethon==1.42.0
+sentence-transformers==5.3.0
+numpy==2.4.4
+openai==2.30.0

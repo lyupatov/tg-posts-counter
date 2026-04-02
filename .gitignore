@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Env
+.env
+venv/
